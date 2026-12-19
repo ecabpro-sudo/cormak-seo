@@ -1,0 +1,6 @@
+{
+  "cormak": {
+    "type": "http",
+    "url": "https://mcp.cormak.app/mcp"
+  }
+}
