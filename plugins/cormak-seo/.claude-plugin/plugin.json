@@ -1,6 +1,7 @@
 {
   "name": "cormak-seo",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "privacyPolicyUrl": "https://cormak.app/privacy",
   "description": "Why might search engines miss your pages? Audit up to 500 URLs, compare a competitor and check AI search readiness. Get affected URLs, evidence and a prioritized SEO fix list in Claude.",
   "author": {
     "name": "Cormak",
