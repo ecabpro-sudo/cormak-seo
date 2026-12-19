@@ -1,8 +1,8 @@
 {
   "name": "cormak-seo",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "privacyPolicyUrl": "https://cormak.app/privacy",
-  "description": "Why might search engines miss your pages? Audit up to 500 URLs, compare a competitor and check AI search readiness. Get affected URLs, evidence and a prioritized SEO fix list in Claude.",
+  "description": "Which SEO fixes matter most? Cormak SEO turns a technical SEO audit of up to 500 URLs into a clear action plan in Claude. Find crawl barriers, compare competitor pages and improve content for AI search (GEO).",
   "author": {
     "name": "Cormak",
     "url": "https://cormak.app"
@@ -19,6 +19,14 @@
     "ai-search",
     "core-web-vitals",
     "indexability",
-    "mcp"
-  ]
+    "mcp",
+    "seo-audit",
+    "website-crawler",
+    "crawlability",
+    "meta-tags",
+    "content-optimization",
+    "ecommerce-seo"
+  ],
+  "displayName": "Cormak SEO",
+  "documentationUrl": "https://github.com/ecabpro-sudo/cormak-seo#readme"
 }

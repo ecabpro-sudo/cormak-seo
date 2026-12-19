@@ -4,6 +4,22 @@
 
 Official plugin by [Cormak](https://cormak.app). [Русское описание](README.ru.md)
 
+## Why use Cormak SEO for an online store?
+
+**One fix can help hundreds of product pages.** If the same indexing barrier appears across a category, ask Claude to group the affected URLs by template. You can hand your developer one ticket with examples and a verification step, then reopen the report for free.
+
+### Why might Google miss my product pages?
+
+Start with a technical SEO audit. Ask which pages crawlers can reach and which show indexing restrictions. Check the affected URLs in Google Search Console to confirm their actual indexing status.
+
+### How do I find content gaps without rewriting every page?
+
+Compare your landing page with a competitor’s for the same search query. Ask which buying question the competitor answers more clearly. Then use the on-page SEO check to draft a sharper title and meta description for that specific search intent.
+
+### How can I make my content easier for AI search to understand?
+
+Run a GEO check and ask Claude to turn a vague paragraph into a direct answer backed by facts on your page. You get a draft you can review before publishing. Cormak SEO leaves your site unchanged.
+
 ## Install in Claude Code
 
 ```

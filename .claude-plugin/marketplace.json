@@ -1,5 +1,7 @@
 {
-  "metadata": {"description": "Official Cormak plugins for SEO audits and AI search analysis in Claude."},
+  "metadata": {
+    "description": "Official Cormak plugins for SEO audits and AI search analysis in Claude."
+  },
   "name": "cormak",
   "owner": {
     "name": "Cormak",
@@ -9,7 +11,7 @@
     {
       "name": "cormak-seo",
       "source": "./plugins/cormak-seo",
-      "description": "Why might search engines miss your pages? Audit up to 500 URLs, compare a competitor and check AI search readiness. Get affected URLs, evidence and a prioritized SEO fix list in Claude.",
+      "description": "Which SEO fixes matter most? Cormak SEO turns a technical SEO audit of up to 500 URLs into a clear action plan in Claude. Find crawl barriers, compare competitor pages and improve content for AI search (GEO).",
       "category": "productivity"
     }
   ]
